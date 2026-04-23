@@ -142,9 +142,6 @@ Health bars are behind names, making it hard to read.
 
 Arguably the best fighting game to come out from Nintendo game desginers, *Street Fighter II' Turbo*, has every right to own this title. Compared to my experience with Mortal Kombat on the Game Boy, the games feels much more controlled and skill-based. Movies are much easier to facilitate consistently. This made the gameplay feel much more engaging as timing and position both became intentional. Visually the game easily balances readability with detailed charactr designs and backgrounds. The controls also stand out as a major strength. Special moves and combos feel more reliable because of the 8 buttons in comparison to the 2 buttons from the previous consoles. Overall, the game demonstrates that with a higher number of possible colours available and controls, and the turbo feature, fighting games get all the more fun.
 
-<img width="645" height="633" alt="image" src="https://github.com/user-attachments/assets/79249b08-49e0-4bfa-b951-99cabbb8ec3f" />
-Image referring to the various game modes (including Turbo)
-
 ---
 
 ## Super Nintendo Entertainment System Hardware Overview
