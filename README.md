@@ -188,7 +188,7 @@ More attack options such as fireballs because of additional controller buttons
 **Fighting Games Today***
 ---
 
-Today, the Nintendo Switch is regarded as the most capable Nintendo console due to its ability yo be both a portable and in home system. This flexibilty as well as major advances in CPU power make games such as *Ultra Street Fighter II The Final Challengers* all the more fun.
+Today, the Nintendo Switch is regarded as the most capable Nintendo console due to its ability to be both a portable and in home system. This flexibilty as well as major advances in CPU power make games such as *Ultra Street Fighter II The Final Challengers* all the more fun.
 
 ---
 Key Hardware Components:
